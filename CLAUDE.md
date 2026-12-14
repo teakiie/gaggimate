@@ -36,3 +36,12 @@ project, not this pipeline.
 - Do not add an "official vs. custom firmware" switch. It was considered and
   rejected for a concrete reason (`FORK.md` §8).
 - Formatting follows upstream: `.clang-format`, `./scripts/format.sh`.
+
+## Project (managed by the project standard)
+
+This fork is the project **MyGaggia**. Spec: [project/project.yaml](https://github.com/teakiie/gaggimate/blob/dev/project/project.yaml) · card:
+[project/PROJECT.md](https://github.com/teakiie/gaggimate/blob/dev/project/PROJECT.md) · map: [project/architecture.md](https://github.com/teakiie/gaggimate/blob/dev/project/architecture.md).
+Work is agreed in [MyGaggia in Odoo](https://agenthost.tail90a791.ts.net:8443/odoo/project/9); whoever is assigned has the ball.
+- The invariants above win over everything in this section.
+- Every document you create or mention is a full clickable link (`pm-link <path>`), never a bare path.
+- Agents work on `agent/<task-id>-<slug>` branches and never push `master`/`dev` or any tag; the owner merges and ships.

@@ -55,7 +55,8 @@ as well as **Update Display**.
 ## 3. The complete fork delta
 
 `git diff v1.10.0..master` (substitute the upstream tag currently merged) — apart
-from this documentation (`FORK.md`, `CLAUDE.md`, `AGENTS.md`, the README banner),
+from this documentation (`FORK.md`, `CLAUDE.md`, `AGENTS.md`, the README banner, and the project-standard
+files `project/` and `.claude/settings.json`, added 2026-12-14),
 the fork is **five changes**, nothing else:
 
 | # | Change | File |

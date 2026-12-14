@@ -1,0 +1,38 @@
+# MyGaggia project spec (project standard: https://github.com/teakiie/Agent-toolkit/blob/main/docs/project-standard.md)
+id: mygaggia
+name: MyGaggia
+visibility: shared
+kit: starter
+owner: Akos
+goal: "Run my own modified GaggiMate firmware on my Gaggia, delivered over the air, while staying current with upstream."
+done_when: "My first own firmware change runs on the machine, installed via OTA from this fork, on top of the latest upstream release."
+repo: teakiie/gaggimate
+runtime: shared
+capabilities:
+  work_items:   {adapter: odoo-project, where: "MyGaggia"}
+  conversation: {adapter: odoo-chatter, inbox_task: "PM inbox"}
+  status:       {adapter: odoo-project-updates}
+  components:   {adapter: repo, where: project/components.yaml}
+  architecture: {adapter: repo, where: project/architecture.md}
+  decisions:    {adapter: repo, where: project/decisions/}
+  lessons:      {adapter: repo, where: project/lessons.md}
+  knowledge:    {adapter: repo, where: FORK.md}
+  code:         {adapter: github, where: teakiie/gaggimate}
+people:
+  - {name: Akos, role: owner, tracker_user: 2}
+agents:
+  pm: {pack: pm}
+  specialists: [{role: swe, pack: swe}]
+access:
+  connectors: [github, odoo]
+  deny: [gmail, drive, calendar, ibkr, homeassistant, linear]
+never:
+  - push a v* tag (a v* tag IS a firmware release to the machine)
+  - mark a GitHub release as prerelease
+  - push to master or dev (work on agent/* branches; the owner merges)
+  - change RELEASE_URL, OTA asset names or lib/OTA/certs/ca_roots.pem (see CLAUDE.md invariants)
+links:
+  repo_url: https://github.com/teakiie/gaggimate
+  default_branch: master
+  work_branch: dev
+  tracker_url: https://agenthost.tail90a791.ts.net:8443/odoo/project/9
