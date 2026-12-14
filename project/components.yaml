@@ -1,0 +1,27 @@
+# Components of MyGaggia. Tasks are tagged comp:<id>; pm-map draws project/architecture.md. Arrows = depends on.
+components:
+  - id: web-ui
+    name: Web UI
+    description: Preact web interface, compiled into the display app image (scripts/build_webui.sh)
+    depends_on: []
+    milestone: null
+  - id: display-firmware
+    name: Display firmware
+    description: LilyGo T-RGB app - UI, WiFi, web server, plugins, OTA client, brew logic
+    depends_on: [web-ui]
+    milestone: null
+  - id: controller-firmware
+    name: Controller firmware
+    description: Real-time board - PID, heater, pump, valve, sensors; updated through the display over BLE OTA
+    depends_on: [display-firmware]
+    milestone: null
+  - id: ota-release-pipeline
+    name: OTA / release pipeline
+    description: v11.x.y tag -> release.yml -> GitHub Release assets -> machine pulls via RELEASE_URL
+    depends_on: [display-firmware, controller-firmware]
+    milestone: null
+  - id: upstream-sync
+    name: Upstream sync
+    description: Merge upstream releases, keep the fork delta minimal (FORK.md 3, 7), upstream watcher
+    depends_on: []
+    milestone: null

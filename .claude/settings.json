@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "deny": [
+      "Bash(git tag*)",
+      "Bash(git push * master*)",
+      "Bash(git push * dev*)",
+      "Bash(git push *--tags*)",
+      "Bash(git push * -f*)",
+      "Bash(git push *--force*)",
+      "Bash(git push * v*)",
+      "Bash(git push *:master*)",
+      "Bash(git push *:dev*)",
+      "Bash(git push *:refs/*)",
+      "Bash(gh release*)",
+      "mcp__claude_ai_Gmail",
+      "mcp__claude_ai_Google_Drive",
+      "mcp__claude_ai_Google_Calendar",
+      "mcp__claude_ai_Interactive_Brokers_IBKR",
+      "mcp__claude_ai_HomeAssistant_remote",
+      "mcp__claude_ai_Linear"
+    ]
+  }
+}
