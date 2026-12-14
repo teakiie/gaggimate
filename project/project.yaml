@@ -19,7 +19,7 @@ capabilities:
   knowledge:    {adapter: repo, where: FORK.md}
   code:         {adapter: github, where: teakiie/gaggimate}
 people:
-  - {name: Akos, role: owner, tracker_user: 2}
+  - {name: Akos, role: owner, tracker_user: 5}   # Odoo user "Mad Agent" (login = owner email)
 agents:
   pm: {pack: pm}
   specialists: [{role: swe, pack: swe}]
